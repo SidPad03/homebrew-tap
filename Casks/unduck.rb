@@ -1,6 +1,6 @@
 cask "unduck" do
-  version "0.1.9"
-  sha256 "36e1b60067fcaca938ef891fa4363f29ea66c9f93bf55da1dcd4aecf6ce447d0"
+  version "0.2.0"
+  sha256 "261419d3fc512cfb0c5b5df538763be7a5e73ea5c31b05fd3d12cb9eefc3977c"
 
   url "https://github.com/SidPad03/unduck/releases/download/v#{version}/Unduck-#{version}.dmg"
   name "Unduck"
