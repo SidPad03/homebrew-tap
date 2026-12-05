@@ -11,14 +11,14 @@ cask "unduck" do
   # disk can move ahead of the cask. Without this, brew keeps trying to "upgrade"
   # an app that already updated itself.
   auto_updates true
-  # The app's Info.plist sets LSMinimumSystemVersion 26.1; routing needs the 26.1
-  # aggregate-device fix. Tahoe is macOS 26.
-  depends_on macos: :tahoe
+  # The app's Info.plist sets LSMinimumSystemVersion 14.2, where process taps and
+  # tap-backed aggregate devices arrived. Sonoma is macOS 14.
+  depends_on macos: :sonoma
 
   app "Unduck.app"
 
   caveats <<~EOS
-    Unduck needs macOS 26.1 or later, and asks for System Audio Recording
-    permission on your first call.
+    Unduck needs macOS 14.2 or later. It asks for Accessibility permission to
+    use ⌘ + Volume, and for System Audio Recording permission on your first call.
   EOS
 end
